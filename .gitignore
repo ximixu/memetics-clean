@@ -1,0 +1,9 @@
+.venv
+*.db
+*.png
+*.jsonl
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.csv
